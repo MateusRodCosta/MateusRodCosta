@@ -22,8 +22,8 @@ I am a driven Software Engineer with over 5 years of professional experience, pa
 ### 🐧 Notable Open Source Contributions
 
 **[Fedora Project](https://fedoraproject.org/)** (Contributor, **FAS**: _mateusrodcosta_) | _Feb 2021 - Present_
-* **Packager:** Packager and maintainer for the official Fedora/RHEL repositories, ensuring compliance with strict packaging guidelines (currently focusing on the `bign-handheld-thumbnailer` package)
-* **Technical Writer:** Regular writer for [Fedora Magazine](https://fedoramagazine.org/), producing in-depth technical writeups and tutorials. Check out my [list of published articles](https://fedoramagazine.org/author/mateusrodcosta/)
+* **Packager:** Packager and maintainer for the official Fedora/RHEL repositories, ensuring compliance with strict packaging guidelines - [My current packages](https://src.fedoraproject.org/user/mateusrodcosta)
+* **Technical Writer:** Regular writer for [Fedora Magazine](https://fedoramagazine.org/), producing in-depth technical writeups and tutorials - [My published articles](https://fedoramagazine.org/author/mateusrodcosta/)
 * **Fedora Docs:** Contributor to the official system documentation
 
 ### 🎮🛠 Gaming Modding
