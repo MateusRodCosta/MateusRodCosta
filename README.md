@@ -11,13 +11,13 @@ I am a driven Software Engineer with over 5 years of professional experience, pa
 ### 💻 Tech Stack & Tools
 * **Languages:** Kotlin, Rust, Java, Dart, JavaScript, SQL
 * **Mobile & UI:** Jetpack Compose, Flutter, Clean Architecture, Multi-module design
-* **OS & Systems:** Linux (Fedora/RHEL ecosystem), Gio (GLib)
+* **OS:** Linux (Fedora/RHEL ecosystem)
 
 ### 💡 Notable Projects
 
 * [**Save Locally**](https://github.com/MateusRodCosta/SaveLocally) [Kotlin, Jetpack Compose, Android] [AGPLv3+] - An open-source (AGPLv3+) privacy-respecting Android utility built with Jetpack Compose. It registers as a Share target, invoking the system file picker to allow users to save files to any local directory, bridging the usability gap for apps lacking a native "Save" option
 * [**Vidya Music**](https://github.com/MateusRodCosta/VidyaMusic) [Kotlin, Jetpack Compose, Android] [AGPLv3+] - A complete native Android rewrite of the legacy application from the ground up to maximize performance. Built using a multi-module Clean Architecture approach, this is a heavily optimized native Android player for the renowned VIP Aersia VGM playlist
-* [**bign-handheld-thumbnailer**](https://github.com/MateusRodCosta/bign-handheld-thumbnailer) [Rust, Gio, Linux] [GPLv2+] - A Linux system tool built in Rust to extract embedded cover art from Nintendo DS and 3DS ROMs. It strictly adheres to the Freedesktop Thumbnail Managing Standard and implements advanced file type detection using Gio and custom mimetypes
+* [**bign-handheld-thumbnailer**](https://github.com/MateusRodCosta/bign-handheld-thumbnailer) [Rust, Linux] [GPLv2+] - A Linux system tool built in Rust to extract embedded cover art from Nintendo DS and 3DS ROMs and homebrew. It strictly adheres to the Freedesktop Thumbnail Managing Standard
 
 ### 🐧 Notable Open Source Contributions
 
